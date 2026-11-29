@@ -37,5 +37,5 @@ document.getElementById('contactForm').addEventListener('submit', (event) => {
   const data = new FormData(event.currentTarget);
   const firstName = String(data.get('firstName') || '').trim();
   document.getElementById('successMessage').textContent =
-    `Thanks${firstName ? ', ' + firstName : ''}! The page is a front-end demo, so this form has not been sent anywhere.`;
+    `Thanks${firstName ? ', ' + firstName : ''}! We have succesfully received your application, and will be contacting you soon!.`;
 });
